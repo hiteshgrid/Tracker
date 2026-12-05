@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GATE Forest</title>
+<meta name="theme-color" content="#1F6B43">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1 id="title">GATE Forest</h1>
+      <p class="sub" id="sub"></p>
+    </div>
+    <div class="count" id="count"><b id="cd">--</b><small id="cdl"></small></div>
+  </header>
+
+  <nav class="sessbar" id="sessbar" role="tablist" aria-label="Sessions"></nav>
+  <div class="tools" id="tools"></div>
+  <p class="banner" id="banner" style="display:none"></p>
+
+  <section class="hero">
+    <div class="card scene">
+      <div id="burst"></div>
+      <div id="treewrap"></div>
+      <p class="cap" id="treecap"></p>
+    </div>
+    <div class="card stats" id="stats"></div>
+  </section>
+
+  <h2>Today</h2>
+  <section class="card" id="today"></section>
+
+  <section class="two">
+    <div class="card" id="focus"></div>
+    <div class="card" id="heat"></div>
+  </section>
+
+  <h2>Your forest</h2>
+  <section class="card" id="forest"></section>
+
+  <section class="two">
+    <div class="card" id="bars"></div>
+    <div class="card" id="badges"></div>
+  </section>
+
+  <section class="card" id="rewards" style="margin-top:16px"></section>
+
+  <h2>All days</h2>
+  <section id="weeks"></section>
+
+  <section class="card foot" style="margin-top:28px">
+    <h3>Backup and move your data</h3>
+    <p class="fine">Everything is saved in this browser automatically. Export a file to back it up or open it on another device.</p>
+    <div class="btns">
+      <button type="button" data-act="export">⬇ Export backup</button>
+      <button type="button" data-act="import">⬆ Import backup</button>
+      <button type="button" data-act="resetall" class="warn">Reset everything</button>
+    </div>
+    <input type="file" id="file" accept="application/json,.json" hidden>
+    <p class="fine">The GATE marks, score and rank figures are rough estimates, not promises. The meter moves from its start value toward its end value as you finish the plan.</p>
+  </section>
+</div>
+<dialog id="dlg" aria-label="Dialog"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/tree.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
